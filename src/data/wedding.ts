@@ -93,7 +93,7 @@ export const WEDDING_DATA: WeddingConfig = {
     firstName: 'Dr. Areeba Rahman',
     fullName: 'Dr. Areeba Rahman',
     initial: 'A',
-    qualification: ['Doctor of Pharmacy'],
+    qualification: ['(Doctor of Pharmacy)'],
     parentsLine: '',
   },
   partnerTwo: {
@@ -101,8 +101,8 @@ export const WEDDING_DATA: WeddingConfig = {
     fullName: 'Syed Mukhtar Uddin',
     initial: 'M',
     qualification: [
-      'M.S. in Data Science (USA)',
-      'Pursuing Ph.D. in Business Intelligence & Data',
+      '(M.S. in Data Science, USA)',
+      '(Pursuing Ph.D. in Business Intelligence & Data)',
     ],
     parentsLine: 'Son of Mr. & Mrs. Syed Iftekhar Uddin',
   },
