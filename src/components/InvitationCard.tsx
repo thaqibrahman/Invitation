@@ -94,11 +94,25 @@ export const InvitationCard: React.FC<InvitationCardProps> = ({ data }) => {
 
                 <h1 className="couple-names">
                   <span className="couple-names__first">{data.partnerOne.firstName}</span>
+                  {data.partnerOne.qualification && data.partnerOne.qualification.length > 0 && (
+                    <span className="couple-names__qualification">
+                      {data.partnerOne.qualification.map((line) => (
+                        <span key={line}>{line}</span>
+                      ))}
+                    </span>
+                  )}
                   {data.partnerOne.parentsLine && (
                     <span className="couple-names__parents">{data.partnerOne.parentsLine}</span>
                   )}
                   <span className="couple-names__amp">with</span>
                   <span className="couple-names__second">{data.partnerTwo.firstName}</span>
+                  {data.partnerTwo.qualification && data.partnerTwo.qualification.length > 0 && (
+                    <span className="couple-names__qualification">
+                      {data.partnerTwo.qualification.map((line) => (
+                        <span key={line}>{line}</span>
+                      ))}
+                    </span>
+                  )}
                   {data.partnerTwo.parentsLine && (
                     <span className="couple-names__parents">{data.partnerTwo.parentsLine}</span>
                   )}

@@ -28,12 +28,14 @@ export interface WeddingConfig {
     firstName: string;
     fullName: string;
     initial: string;
+    qualification?: string[];
     parentsLine: string;
   };
   partnerTwo: {
     firstName: string;
     fullName: string;
     initial: string;
+    qualification?: string[];
     parentsLine: string;
   };
   requestLine: string;
@@ -91,12 +93,17 @@ export const WEDDING_DATA: WeddingConfig = {
     firstName: 'Dr. Areeba Rahman',
     fullName: 'Dr. Areeba Rahman',
     initial: 'A',
+    qualification: ['Doctor of Pharmacy'],
     parentsLine: '',
   },
   partnerTwo: {
     firstName: 'Syed Mukhtar Uddin',
     fullName: 'Syed Mukhtar Uddin',
     initial: 'M',
+    qualification: [
+      'M.S. in Data Science (USA)',
+      'Pursuing Ph.D. in Business Intelligence & Data',
+    ],
     parentsLine: 'Son of Mr. & Mrs. Syed Iftekhar Uddin',
   },
   requestLine:
@@ -106,14 +113,14 @@ export const WEDDING_DATA: WeddingConfig = {
     attribution: 'Prophetic Dua · Sunan Abi Dawud, 2130',
   },
   date: {
-    iso: '2027-01-02T16:30:00+05:30',
+    iso: '2027-01-02T20:00:00+05:30',
     durationHours: 7,
     dayOfWeek: 'Saturday',
     month: 'January',
     day: '02',
     year: '2027',
     hijriDisplay: '23 Rajab 1448 AH',
-    timeDisplay: 'Half past four in the afternoon',
+    timeDisplay: '8:00 PM',
     timezoneLabel: 'IST',
   },
   venue: {
