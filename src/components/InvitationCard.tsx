@@ -80,6 +80,7 @@ export const InvitationCard: React.FC<InvitationCardProps> = ({ data }) => {
                 <p className="bismillah bismillah--card" dir="rtl" lang="ar">
                   {data.bismillah}
                 </p>
+                <p className="bismillah-translation">{data.bismillahTranslation}</p>
                 <span className="eyebrow">{data.editionLabel}</span>
 
                 <MonogramCrest
@@ -88,19 +89,20 @@ export const InvitationCard: React.FC<InvitationCardProps> = ({ data }) => {
                   year={data.date.year}
                 />
 
-                <p className="hero-lead">{data.invitationLead}</p>
+                <p className="hosts-line">{data.invitationLead}</p>
+                <p className="request-line">{data.requestLine}</p>
 
                 <h1 className="couple-names">
                   <span className="couple-names__first">{data.partnerOne.firstName}</span>
-                  <span className="couple-names__parents">{data.partnerOne.parentsLine}</span>
-                  <span className="couple-names__amp" aria-hidden="true">
-                    &amp;
-                  </span>
+                  {data.partnerOne.parentsLine && (
+                    <span className="couple-names__parents">{data.partnerOne.parentsLine}</span>
+                  )}
+                  <span className="couple-names__amp">with</span>
                   <span className="couple-names__second">{data.partnerTwo.firstName}</span>
-                  <span className="couple-names__parents">{data.partnerTwo.parentsLine}</span>
+                  {data.partnerTwo.parentsLine && (
+                    <span className="couple-names__parents">{data.partnerTwo.parentsLine}</span>
+                  )}
                 </h1>
-
-                <p className="request-line">{data.requestLine}</p>
 
                 <FineDivider className="hero-divider" />
 
